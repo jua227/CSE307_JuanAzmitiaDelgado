@@ -1,0 +1,68 @@
+pdb_id,ligand,protein,enzyme_class
+1ADS,,aldose reductase,oxidoreductase
+9ICD,,isocitrate dehydrogenase,oxidoreductase
+1PGD,,6-phosphogluconate dehydrogenase,oxidoreductase
+1IPD,,3-isopropylmalate dehydrogenase,oxidoreductase
+1GOX,,glycolate oxidase,oxidoreductase
+1TDE,,thioredoxin reductase,oxidoreductase
+1CND,,nitrate reductase,oxidoreductase
+1OYB,,old yellow enzyme,oxidoreductase
+2NPX,,NADH peroxidase,oxidoreductase
+1CCA,,cytochrome c peroxidase,oxidoreductase
+1ARP,,peroxidase,oxidoreductase
+1PBE,,p-hydroxybenzoate hydroxylase,oxidoreductase
+1HMY,,HhaI DNA methyltransferase,transferase
+3CLA,,chloramphenicol acetyltransferase,transferase
+1GPB,,glycogen phosphorylase b,transferase
+1ULA,,purine nucleoside phosphorylase,transferase
+1STO,,orotate phosphoribosyltransferase,transferase
+2YHX,,yeast hexokinase B,transferase
+1PHP,,3-phosphoglycerate kinase,transferase
+1GKY,,guanylate kinase,transferase
+2CUT,,cutinase,hydrolase
+1THG,,lipase,hydrolase
+1ACK,,acetylcholinesterase,hydrolase
+1RPA,,prostatic acid phosphatase,hydrolase
+1RNH,,ribonuclease H,hydrolase
+1ONC,,P-30 protein (onconase),hydrolase
+1FUT,,ribonuclease F1,hydrolase
+1ROB,,ribonuclease A,hydrolase
+1SNC,,staphylococcal nuclease,hydrolase
+1CDG,,cyclodextrin glycosyltransferase,hydrolase
+1BYB,,beta-amylase,hydrolase
+3BCL,,bacteriochlorophyll A protein,hydrolase
+1XNB,,xylanase,hydrolase
+2SIM,,sialidase,hydrolase
+1BYH,,glucanohydrolase H,hydrolase
+1FMP,,ricin,hydrolase
+1BLL,,leucine aminopeptidase,hydrolase
+2CTC,,carboxypeptidase A,hydrolase
+2GMT,,gamma chymotrypsin,hydrolase
+1PPC,,trypsin,hydrolase
+2ALP,,alpha-lytic protease,hydrolase
+1ELA,,elastase,hydrolase
+1HNE,,human neutrophil elastase,hydrolase
+1PEK,,proteinase K,hydrolase
+3SGA,,proteinase A,hydrolase
+1PIP,,papain,hydrolase
+1SMR,,renin,hydrolase
+1PPL,,penicillopepsin,hydrolase
+3APR,,rhizopuspepsin,hydrolase
+1EPM,,endothiapepsin,hydrolase
+1MPP,,renin (1MPP),hydrolase
+1HYT,,thermolysin,hydrolase
+1IAG,,adamalysin II,hydrolase
+1ADD,,adenosine deaminase,hydrolase
+2DHC,,haloalkane dehalogenase,hydrolase
+1PII,,anthranilate isomerase,lyase
+2DKB,,decarboxylase,lyase
+1CSH,,citrate synthase,lyase
+2POR,,porin,lyase
+1CIL,,carbonic anhydrase II,lyase
+8ACN,,aconitase,lyase
+5ENL,,enolase,lyase
+1ABK,,endonuclease III,lyase
+1PDA,,porphobilinogen deaminase,lyase
+1MNS,,mandelate racemase,isomerase
+3PGM,,phosphoglycerate mutase,isomerase
+1BIB,,BirA bifunctional protein,ligase

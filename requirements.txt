@@ -1,0 +1,5 @@
+# Tested with Python 3.13 (should work with Python 3.9 or newer)
+numpy
+scipy
+matplotlib
+pandas

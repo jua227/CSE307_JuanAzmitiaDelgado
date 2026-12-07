@@ -1,0 +1,21 @@
+pdb_id,ligand,protein,source
+1SNC,,staphylococcal nuclease,paper Fig. 3
+2ABK,,endonuclease III,paper Fig. 5A
+1ACK,,acetylcholinesterase,paper Fig. 5B
+2POR,,porin,paper Fig. 5C
+1ROB,,ribonuclease A,paper Fig. 5D
+1PII,,anthranilate isomerase,paper Fig. 5E
+1TDE,,thioredoxin reductase,paper Fig. 5F
+2NPX,,NADH peroxidase,paper Fig. 5G
+3BCL,,bacteriochlorophyll A protein,paper Fig. 5H
+1GPB,,glycogen phosphorylase,paper Fig. 5I
+1MNS,,mandelate racemase,paper text
+1PPL,,penicillopepsin,paper text
+1PHP,,named in paper text,paper text
+1RNH,,named in paper text,paper text
+1ONC,,named in paper text,paper text
+1ADD,,named in paper text,paper text
+1CIL,,named in paper text,paper text
+1ELA,,elastase + inhibitor,paper Fig. 8B
+1ELC,,elastase + inhibitor,paper Fig. 8C
+1FKF,,FK506 binding protein,paper Fig. 8D
