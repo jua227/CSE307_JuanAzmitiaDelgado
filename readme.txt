@@ -6,9 +6,9 @@ Juan Pablo Azmitia Delgado (Lehigh University, Dr. Brian Chen, Fall 2026)
 
 I built my own pocket finder and pocket comparer, and then used them to reproduce results from two papers.
 
-Paper 1 (OriginalPaper.pdf): Liang, J., Edelsbrunner, H., & Woodward, C. (1998). Anatomy of protein pockets and cavities: Measurement of binding site geometry and implications for ligand design. Protein Science, 7(9), 1884-1897. This is the CAST method, which finds pockets with alpha shapes. The result I reproduce (Experiment 1) is that the ligand binding site is the largest pocket of the protein in 74% of single-pocket sites (29 of 39).
+Paper 1: Liang, J., Edelsbrunner, H., & Woodward, C. (1998). Anatomy of protein pockets and cavities: Measurement of binding site geometry and implications for ligand design. Protein Science, 7(9), 1884-1897. This is the CAST method, which finds pockets with alpha shapes. The result I reproduce (Experiment 1) is that the ligand binding site is the largest pocket of the protein in 74% of single-pocket sites (29 of 39).
 
-Paper 2 (OriginalPaper_pvSOAR.pdf): Binkowski, T. A., Freeman, P., & Liang, J. (2004). pvSOAR: Detecting similar surface patterns of pocket and void surfaces of amino acid residues on proteins. Nucleic Acids Research, 32(Web Server issue), W555-W558. https://doi.org/10.1093/nar/gkh390. The result I reproduce (Experiment 2) is their Figure 1, where a pocket of 1M33 (BioH from E. coli) matches a pocket of 1A8S (a haloperoxidase) with a cRMSD of 1.973 A and an oRMSD of 0.264, even though the two proteins are not related overall.
+Paper 2: Binkowski, T. A., Freeman, P., & Liang, J. (2004). pvSOAR: Detecting similar surface patterns of pocket and void surfaces of amino acid residues on proteins. Nucleic Acids Research, 32(Web Server issue), W555-W558. https://doi.org/10.1093/nar/gkh390. The result I reproduce (Experiment 2) is their Figure 1, where a pocket of 1M33 (BioH from E. coli) matches a pocket of 1A8S (a haloperoxidase) with a cRMSD of 1.973 A and an oRMSD of 0.264, even though the two proteins are not related overall.
 
 How the method works, in short:
   1. Every atom is treated as a ball. The radius is the van der Waals radius plus 1.4 A for a water molecule.
