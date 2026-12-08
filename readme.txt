@@ -1,6 +1,5 @@
-CSE 307 Final Project: Alpha Shapes for Comparing Ligand Binding Cavities
-Juan Pablo Azmitia Delgado (Lehigh University, Dr. Brian Chen, Fall 2026)
-
+Alpha Shapes for Comparing Ligand Binding Cavities
+Juan Pablo Azmitia Delgado 
 
 1. WHAT THIS PROJECT IS
 
